@@ -1,6 +1,6 @@
 <!-- Bannière -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:0d1117&height=200&section=header&text=SEBGO%20ELVIS&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=D%C3%A9veloppeur%20Full-Stack%20%E2%80%A2%20Web%20%26%20Mobile&descAlignY=58&descSize=18&animation=fadeIn" alt="SEBGO ELVIS" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:0d1117&height=200&section=header&text=SEBGO%20ELVIS&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Developpeur%20Full-Stack%20Web%20et%20Mobile&descAlignY=58&descSize=18&animation=fadeIn" alt="SEBGO ELVIS" />
 </p>
 
 <h2 align="center">Salut 👋🏾, moi c'est Elvis</h2>
@@ -95,8 +95,8 @@ Ma façon de travailler : **comprendre le besoin → faire une première version
 ### 📊 Mes stats GitHub
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=DEVELVIS54&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff&locale=fr" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DEVELVIS54&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&locale=fr" />
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=DEVELVIS54&theme=github_dark" />
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=DEVELVIS54&theme=github_dark" />
 </p>
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=DEVELVIS54&theme=github-dark-blue&hide_border=true&background=0d1117&ring=1f6feb&fire=58a6ff&currStreakLabel=58a6ff&locale=fr" />
